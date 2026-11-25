@@ -1,33 +1,38 @@
 # React Projects
 
-A collection of React projects, built day by day from basic to advanced. Each project lives in its own folder and focuses on a new set of concepts.
+A collection of React projects built while learning React step by step, from the basics
+to advanced state management. Every project lives in its own folder and builds on the
+concepts of the previous ones.
 
-All projects use **React + TypeScript** with **Vite**.
+**Stack:** React, TypeScript, Vite, Tailwind CSS
 
 ## Projects
 
-| # | Project | Key concepts |
-|---|---|---|
-| 1 | [Personal Portfolio](./project1) | JSX, functional components, splitting UI into components |
-| 2 | [ShopEase Product Catalog](./project2) | Props, typed props, reusable components, CSS Modules, responsive grid |
-| 3 | [React State Quiz](./project3) | `useState`, events, conditional rendering, immutable updates |
-| 4 | [Student Registration App](./project4) | Lists and keys, controlled forms, validation, lifting state up, Tailwind CSS |
-| 5 | [Expense Tracker](./project5) | `useEffect`, cleanup, `useRef`, `localStorage`, debounced search |
-| 6 | [Multi-Page Admin Dashboard](./project6) | React Router, nested and protected routes, `useSearchParams` |
-| 7 | [Product Inventory Dashboard](./project7) | REST API CRUD, `fetch`, loading and error states, pagination, `AbortController` |
-| 8 | [Shopping Cart Application](./project8) | Context API, `useReducer`, custom hooks, global state, persistence |
+| # | Project | Folder | Main Concepts |
+|---|---------|--------|---------------|
+| 1 | Personal Portfolio | `project1` | JSX, functional components, splitting UI into components |
+| 2 | ShopEase Product Catalog | `project2` | Props, composition, reusable components, CSS Modules |
+| 3 | React State Quiz | `project3` | `useState`, events, conditional rendering, derived values |
+| 4 | Student Registration App | `project4` | Lists and keys, forms, validation, lifting state up |
+| 5 | Expense Tracker | `project5` | `useEffect`, `useRef`, localStorage, debounced search |
+| 6 | Multi-Page Admin Dashboard | `project6` | React Router, protected routes, nested routes, URL filters |
+| 7 | Product Inventory Dashboard | `project7` | REST API, fetch, CRUD, loading/error states, pagination |
+| 8 | Shopping Cart Application | `project8` | Context API, `useReducer`, global state, custom hooks |
+| 9 | Task Management Board (Kanban) | `project9` | State colocation, derived state, split contexts, optimistic updates |
 
 ## Learning Path
 
-1. **Foundations:** JSX, components, props
-2. **State:** `useState`, events, conditional rendering
-3. **Forms and lists:** controlled inputs, keys, validation, lifting state up
-4. **Side effects:** `useEffect`, `useRef`, browser storage
-5. **Routing:** multi-page apps, protected routes
-6. **Data fetching:** REST APIs, CRUD, error handling
-7. **Global state:** Context API, `useReducer`, custom hooks
+1. **React basics:** components, JSX, SPA concepts, Vite + TypeScript setup
+2. **Props and composition:** typed props, children, reusable UI, CSS Modules
+3. **State with `useState`:** events, re-rendering, immutable updates, conditional rendering
+4. **Lists and forms:** keys, controlled inputs, validation, lifting state up, Tailwind
+5. **Side effects:** `useEffect`, dependency arrays, cleanup, `useRef`, localStorage
+6. **Routing:** React Router, nested and protected routes, search params
+7. **Data fetching:** REST, async/await, CRUD, error handling, pagination
+8. **Global state:** Context API, `useReducer`, custom hooks
+9. **State architecture:** where state lives, avoiding duplicates, derived state, splitting contexts, batching, `key` resets, optimistic updates and rollback
 
-## Run Any Project
+## Running a Project
 
 ```bash
 cd <project-folder>
@@ -35,6 +40,12 @@ npm install
 npm run dev
 ```
 
+## Latest Project
+
+**Task Management Board (Kanban)** (`project9`): drag tasks between
+Todo, In Progress, Review and Done, with search, filters, a task modal, and optimistic
+moves that roll back when the (fake) server fails.
+
 ## Author
 
-Ali Hassan ([@ali-hassan-january2004](https://github.com/ali-hassan-january2004))
+Ali Hassan ([ali-hassan-january2004](https://github.com/ali-hassan-january2004))
