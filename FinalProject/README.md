@@ -1,75 +1,79 @@
-# React + TypeScript + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + TypeScript HR app for managing employees and departments, built as the final project of a 13-day React course.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Login page with protected routes
+- Dashboard layout with sidebar and header
+- Statistics cards: total employees, active employees, departments, new joiners
+- Employees table with search, filters, sorting and pagination
+- Add, view, edit and delete employees
+- Employee form validated with React Hook Form and Zod
+- Departments page
+- Loading, error and empty states
+- Toast notifications
+- Responsive layout for mobile and desktop
+- Lazy-loaded pages
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, TypeScript (strict), Vite, React Router, Context API + useReducer, React Hook Form, Zod, Tailwind CSS, react-hot-toast, json-server (mock REST API), Vitest, Testing Library, MSW, Playwright.
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
+npm run api   # mock REST API on http://localhost:3001
+npm run dev   # app on http://localhost:5173
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Demo login: `admin@company.com` / `admin123`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Scripts
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the Vite dev server |
+| `npm run api` | Start json-server with `db.json` |
+| `npm run build` | Type-check and build for production |
+| `npm run lint` | Run ESLint |
+| `npm test` | Run unit/component/form/API tests in watch mode |
+| `npm run test:run` | Run those tests once |
+| `npm run e2e` | Run Playwright end-to-end tests |
+
+## Testing
+
+- **Component tests:** `StatCard`, `EmployeeTable`
+- **Form test:** `EmployeeForm` validation and submission
+- **API tests:** employees API against an MSW mock server
+- **End-to-end:** login/logout, route protection, add/search/delete an employee
+
+`npm run e2e` starts the API and the dev server automatically if they are not running.
+
+## Project structure
 
 ```
+src/
+  api/          fetch calls
+  components/   ui, dashboard, employees, departments
+  context/      auth and employees providers
+  hooks/        custom hooks
+  layouts/      dashboard shell
+  pages/        route pages (lazy loaded)
+  reducers/     employees reducer
+  routes/       router and protected route
+  schemas/      Zod schemas
+  test/         unit, form and API tests
+  types/        TypeScript types
+  utils/        helpers
+e2e/            Playwright tests
+```
+
+## Notes
+
+Authentication is simulated against json-server for learning purposes. A real app would verify credentials on a server and issue a token.
+
+## Demo
+
+Add your demo video link here.

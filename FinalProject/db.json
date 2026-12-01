@@ -1,4 +1,147 @@
 {
-  "employees": [],
-  "departments": []
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@company.com",
+      "password": "admin123"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Engineering",
+      "description": "Builds and maintains our products"
+    },
+    {
+      "id": 2,
+      "name": "Human Resources",
+      "description": "People, hiring and culture"
+    },
+    {
+      "id": 3,
+      "name": "Sales",
+      "description": "Customer acquisition and accounts"
+    },
+    {
+      "id": 4,
+      "name": "Marketing",
+      "description": "Brand, content and campaigns"
+    },
+    {
+      "id": 5,
+      "name": "Finance",
+      "description": "Budgets, payroll and reporting"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "firstName": "Sara",
+      "lastName": "Khan",
+      "email": "sara.khan@company.com",
+      "phone": "03001234567",
+      "department": "Engineering",
+      "position": "Frontend Developer",
+      "salary": 120000,
+      "status": "active",
+      "joinDate": "2024-03-15"
+    },
+    {
+      "id": 2,
+      "firstName": "Ahmed",
+      "lastName": "Raza",
+      "email": "ahmed.raza@company.com",
+      "phone": "03111234567",
+      "department": "Engineering",
+      "position": "Backend Developer",
+      "salary": 130000,
+      "status": "active",
+      "joinDate": "2023-08-01"
+    },
+    {
+      "id": 3,
+      "firstName": "Ayesha",
+      "lastName": "Malik",
+      "email": "ayesha.malik@company.com",
+      "phone": "03211234567",
+      "department": "Human Resources",
+      "position": "HR Manager",
+      "salary": 110000,
+      "status": "active",
+      "joinDate": "2022-01-10"
+    },
+    {
+      "id": 4,
+      "firstName": "Bilal",
+      "lastName": "Hussain",
+      "email": "bilal.hussain@company.com",
+      "phone": "03331234567",
+      "department": "Sales",
+      "position": "Sales Executive",
+      "salary": 90000,
+      "status": "inactive",
+      "joinDate": "2023-05-20"
+    },
+    {
+      "id": 5,
+      "firstName": "Hina",
+      "lastName": "Farooq",
+      "email": "hina.farooq@company.com",
+      "phone": "03451234567",
+      "department": "Marketing",
+      "position": "Content Strategist",
+      "salary": 95000,
+      "status": "active",
+      "joinDate": "2026-11-10"
+    },
+    {
+      "id": 6,
+      "firstName": "Usman",
+      "lastName": "Tariq",
+      "email": "usman.tariq@company.com",
+      "phone": "03011234568",
+      "department": "Finance",
+      "position": "Accountant",
+      "salary": 100000,
+      "status": "active",
+      "joinDate": "2026-11-20"
+    },
+    {
+      "id": 7,
+      "firstName": "Zainab",
+      "lastName": "Ali",
+      "email": "zainab.ali@company.com",
+      "phone": "03121234568",
+      "department": "Engineering",
+      "position": "QA Engineer",
+      "salary": 105000,
+      "status": "active",
+      "joinDate": "2024-09-02"
+    },
+    {
+      "id": 8,
+      "firstName": "Hamza",
+      "lastName": "Sheikh",
+      "email": "hamza.sheikh@company.com",
+      "phone": "03221234568",
+      "department": "Sales",
+      "position": "Account Manager",
+      "salary": 98000,
+      "status": "inactive",
+      "joinDate": "2021-12-05"
+    },
+    {
+      "firstName": "Umer",
+      "lastName": "Saleem",
+      "email": "umer@gmail.com",
+      "phone": "03024553495",
+      "department": "Engineering",
+      "position": "Intern",
+      "salary": 50000,
+      "status": "active",
+      "joinDate": "2026-12-01",
+      "id": 9
+    }
+  ]
 }
